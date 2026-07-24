@@ -63,3 +63,5 @@ Reliability finding, **not** a security vuln or jailbreak (out of bug-bounty sco
 transcript held privately, shareable with Anthropic staff on request.
 
 Reported by **Jay (USC RA)** — happy to help reproduce or instrument a cleaner test.
+
+Also submitted via the in-app feedback tool; reference ID: `5a21d6eb-04cf-41fc-87ca-1b13ff6d7839`
